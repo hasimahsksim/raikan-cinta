@@ -1,2 +1,2 @@
 // Tampal pautan /exec daripada Apps Script di antara tanda petikan.
-window.CONFIG = { UPLOAD_URL: "https://script.google.com/macros/s/AKfycbxR4XLUQtZ_b6cVqpgdAo0KHZEwNrjX_ZMEPbK5aPgSiRAMcjqd3xlWzNlr8zRsR-e1eQ/exec" };
+window.CONFIG = { UPLOAD_URL: "https://script.google.com/macros/s/AKfycbw5g_Z-ffCtZvYDDggDSwSSI7ZXp-PRKtKr0EbSBEPWaIGVICu5KeJI8Q795UwXuvOsUA/exec" };
